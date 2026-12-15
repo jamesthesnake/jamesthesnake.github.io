@@ -1,1 +1,16 @@
-	_site/
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jekyll output and caches
+/_site/
+/.jekyll-cache/
+/.jekyll-metadata
+/.sass-cache/
+
+# Unity-generated local files (the published WebGL build is tracked)
+/Tower_Defense/Library/
+/Tower_Defense/Temp/
+/Tower_Defense/Obj/
+/Tower_Defense/Logs/
+/Tower_Defense/UserSettings/
