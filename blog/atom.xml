@@ -1,23 +1,22 @@
 ---
-layout: feed
 ---
+{% assign site_origin = "https://jamesthesnake.github.io" -%}
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
  
- <title>Hank Quinlan's Blog</title>
- <link href="http://hankquinlan.github.io/blog/atom.xml" rel="self"/>
- <link href="http://hankquinlan.github.io/blog"/>
+ <title>James Hennessy's Blog</title>
+ <link href="{{ site_origin }}/blog/atom.xml" rel="self"/>
+ <link href="{{ site_origin }}/blog/"/>
  <updated>{{ site.time | date_to_xmlschema }}</updated>
  <id>http://hankquinlan.github.io/blog</id>
  <author>
-   <name>Hank Quinlan</name>
-   <email>hankquinlanhub@gmail.com</email>
+   <name>James Hennessy</name>
  </author>
 
  {% for post in site.posts %}
  <entry>
-   <title>{{ post.title }}</title>
-   <link href="http://hankquinlan.github.io{{ post.url }}"/>
+   <title>{{ post.title | xml_escape }}</title>
+   <link href="{{ site_origin }}{{ post.url | xml_escape }}"/>
    <updated>{{ post.date | date_to_xmlschema }}</updated>
    <id>http://hankquinlan.github.io/{{ post.id }}</id>
    <content type="html">{{ post.content | xml_escape }}</content>
